@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Moneda -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54m-26,0a26,26 0,1 1,52 0a26,26 0,1 1,-52 0" />
+    <!-- Símbolo $ simplificado -->
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M51,34h6v4h4v6h-10v4h8a4,4 0,0 1,4 4v6a4,4 0,0 1,-4 4h-2v4h-6v-4h-4v-6h10v-4h-8a4,4 0,0 1,-4 -4v-6a4,4 0,0 1,4 -4h2z" />
+</vector>

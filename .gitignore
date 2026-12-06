@@ -1,0 +1,15 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Credenciales de firma: NUNCA subir al repositorio
+keystore.properties
+*.jks
+*.keystore
